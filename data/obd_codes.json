@@ -1,0 +1,47 @@
+[
+  {
+    "id": "P0300",
+    "title": "Random/Multiple Cylinder Misfire",
+    "description": "The engine control module detected misfires across cylinders.",
+    "possible_causes": ["Spark plugs", "Ignition coils", "Fuel injector issue"],
+    "severity": "high",
+    "can_drive": "limited",
+    "recommended_action": "Drive only if necessary and schedule urgent ignition/fuel diagnosis."
+  },
+  {
+    "id": "P0420",
+    "title": "Catalyst System Efficiency Below Threshold",
+    "description": "Catalytic converter efficiency is lower than expected.",
+    "possible_causes": ["Catalytic converter wear", "O2 sensor fault", "Exhaust leak"],
+    "severity": "medium",
+    "can_drive": "yes",
+    "recommended_action": "Book emissions and exhaust system check soon."
+  },
+  {
+    "id": "P0171",
+    "title": "System Too Lean (Bank 1)",
+    "description": "Engine is running with excess air compared to fuel.",
+    "possible_causes": ["Vacuum leak", "Dirty MAF sensor", "Low fuel pressure"],
+    "severity": "medium",
+    "can_drive": "limited",
+    "recommended_action": "Avoid aggressive driving and inspect intake/fuel system."
+  },
+  {
+    "id": "P0128",
+    "title": "Coolant Thermostat Below Regulating Temperature",
+    "description": "Engine is taking too long to reach proper operating temperature.",
+    "possible_causes": ["Thermostat stuck open", "Coolant sensor fault", "Cooling issue"],
+    "severity": "low",
+    "can_drive": "yes",
+    "recommended_action": "Service cooling system to maintain fuel efficiency and engine health."
+  },
+  {
+    "id": "P0562",
+    "title": "System Voltage Low",
+    "description": "Vehicle electrical system voltage is below expected range.",
+    "possible_causes": ["Weak battery", "Alternator issue", "Wiring fault"],
+    "severity": "medium",
+    "can_drive": "limited",
+    "recommended_action": "Test battery and charging system promptly."
+  }
+]

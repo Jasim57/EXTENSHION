@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Status67 Car Warning Light Decoder (Dubai/UAE)",
+  "description": "UAE-focused Status67 diagnostics assistant with English/Arabic UI and no data collection.",
+  "version": "0.3.1",
+  "action": {
+    "default_title": "Status67 Assistant",
+    "default_popup": "popup.html"
+  }
+}

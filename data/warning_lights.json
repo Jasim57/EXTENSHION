@@ -1,0 +1,47 @@
+[
+  {
+    "id": "WL-CHECK-ENGINE",
+    "title": "Check Engine",
+    "description": "Engine/emissions system detected a fault that needs diagnosis.",
+    "possible_causes": ["Sensor issue", "Ignition misfire", "Fuel/air imbalance"],
+    "severity": "medium",
+    "can_drive": "limited",
+    "recommended_action": "Avoid long trips and book a diagnostic scan at Status67."
+  },
+  {
+    "id": "WL-OIL",
+    "title": "Oil Pressure",
+    "description": "Oil pressure is too low and engine damage risk is high.",
+    "possible_causes": ["Low oil level", "Oil pump issue", "Oil leak"],
+    "severity": "high",
+    "can_drive": "no",
+    "recommended_action": "Stop the vehicle safely and arrange assistance immediately."
+  },
+  {
+    "id": "WL-BATTERY",
+    "title": "Battery/Charging",
+    "description": "Charging system may not be providing enough current.",
+    "possible_causes": ["Weak battery", "Alternator fault", "Loose terminals"],
+    "severity": "medium",
+    "can_drive": "limited",
+    "recommended_action": "Turn off non-essential electronics and inspect charging system soon."
+  },
+  {
+    "id": "WL-BRAKE",
+    "title": "Brake Warning",
+    "description": "Brake system warning indicating fluid or brake component issue.",
+    "possible_causes": ["Low brake fluid", "Worn pads", "Brake system leak"],
+    "severity": "high",
+    "can_drive": "no",
+    "recommended_action": "Do not continue driving; request immediate brake inspection."
+  },
+  {
+    "id": "WL-TPMS",
+    "title": "Tire Pressure",
+    "description": "One or more tires have low pressure affecting safety and fuel economy.",
+    "possible_causes": ["Temperature drop", "Puncture", "Slow leak"],
+    "severity": "low",
+    "can_drive": "yes",
+    "recommended_action": "Inflate to spec and inspect tire for puncture if warning persists."
+  }
+]
