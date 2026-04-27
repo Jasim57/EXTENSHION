@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Status67 Assistant</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <div class="top-row">
+          <h1 data-i18n="appTitle">Status67 Assistant</h1>
+          <label class="lang-switch" for="lang-select">
+            <span data-i18n="language">Language</span>
+            <select id="lang-select" aria-label="Language selector">
+              <option value="en">English</option>
+              <option value="ar">العربية</option>
+            </select>
+          </label>
+        </div>
+        <p class="subtitle" data-i18n="subtitle">UAE-focused car repair, diagnostics, detailing, and emergency support.</p>
+        <p class="uae-badge" data-i18n="targetCountry">Target country: United Arab Emirates (UAE)</p>
+        <a class="site-link" href="https://status67.com/" target="_blank" rel="noopener noreferrer" data-i18n="officialSite">Official website: status67.com</a>
+      </header>
+
+      <section class="card emergency-card">
+        <h2 data-i18n="emergency">Emergency help</h2>
+        <div class="emergency-actions">
+          <a class="cta emergency" href="tel:+971000000000" data-i18n="callNow">Call now</a>
+          <a class="cta emergency" href="https://status67.com/contact-us/" target="_blank" rel="noopener noreferrer" data-i18n="whatsappNow">WhatsApp now</a>
+        </div>
+      </section>
+
+      <section class="tabs" role="tablist" aria-label="Lookup type">
+        <button id="tab-warnings" class="tab active" data-tab="warnings" role="tab" aria-selected="true" data-i18n="warningLights">Warning Lights</button>
+        <button id="tab-obd" class="tab" data-tab="obd" role="tab" aria-selected="false" data-i18n="obdCodes">OBD Codes</button>
+      </section>
+
+      <section class="search-panel">
+        <label for="query" id="query-label" data-i18n="searchWarning">Search warning light</label>
+        <input id="query" type="text" placeholder="e.g. check engine" autocomplete="off" />
+      </section>
+
+      <section id="results" class="results" aria-live="polite"></section>
+
+      <footer>
+        <a class="cta primary" id="book-link" href="https://status67.com/" target="_blank" rel="noopener noreferrer" data-i18n="bookInspection">Book inspection</a>
+        <a class="cta" id="wa-link" href="https://status67.com/contact-us/" target="_blank" rel="noopener noreferrer">WhatsApp Status67</a>
+        <a class="meta-link" href="https://status67.com/privacy-policy/" target="_blank" rel="noopener noreferrer" data-i18n="privacyPolicy">Privacy policy</a>
+        <a class="meta-link" href="https://status67.com/contact-us/" target="_blank" rel="noopener noreferrer" data-i18n="support">Support</a>
+        <p class="privacy-note" data-i18n="privacyNote">No data collection: this extension does not send or sell personal data.</p>
+      </footer>
+    </main>
+
+    <template id="result-template">
+      <article class="card">
+        <div class="row">
+          <h2 class="title"></h2>
+          <span class="severity"></span>
+        </div>
+        <p class="description"></p>
+        <p><strong data-i18n="possibleCauses">Possible causes:</strong> <span class="causes"></span></p>
+        <p><strong data-i18n="canYouDrive">Can you drive?</strong> <span class="can-drive"></span></p>
+        <p><strong data-i18n="recommendedAction">Recommended action:</strong> <span class="action"></span></p>
+      </article>
+    </template>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
